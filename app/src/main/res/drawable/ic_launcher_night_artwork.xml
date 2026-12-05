@@ -1,0 +1,22 @@
+<!-- HyperStep 原创资源：图标样式徽章（未沿用 NeXtep 上游图标/位图）。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#263238"
+        android:pathData="M14,14 h80 a12,12 0 0 1 12,12 v56 a12,12 0 0 1 -12,12 h-80 a12,12 0 0 1 -12,-12 v-56 a12,12 0 0 1 12,-12 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,33 h9 v42 h-9 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,33 h9 v42 h-9 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,52 h26 v8 h-26 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71,49 L80,57 L71,65 Z" />
+</vector>

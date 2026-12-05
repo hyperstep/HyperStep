@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 此文件已被修改（This file has been modified）。原始项目：NeXtep — Copyright 2026 lujinxin；依据 Apache License 2.0 修改并重新分发。 -->
+<resources>
+    <string name="control_video_toggle_playback">재생 또는 일시 정지</string>
+    <string name="control_video_fit">전체 화면 내용 표시</string>
+    <string name="control_video_fill">영역 채우기 (영상 자르기)</string>
+</resources>
