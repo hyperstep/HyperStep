@@ -1,0 +1,19 @@
+<!-- HyperStep 原创资源：自适应图标前景（字母 H 融合向前步进的箭头，未沿用上游素材）。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,33 h9 v42 h-9 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,33 h9 v42 h-9 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,52 h26 v8 h-26 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71,49 L80,57 L71,65 Z" />
+</vector>

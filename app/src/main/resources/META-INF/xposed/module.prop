@@ -1,0 +1,12 @@
+# 此文件已被修改（This file has been modified）。
+# 原始项目：NeXtep — Copyright 2026 lujinxin（Apache License 2.0）。
+id=hyperstep
+name=HyperStep
+version=1.0.0
+versionCode=1
+author=HyperStep (based on NeXtep by lujinxin)
+description=HyperOS 1~4 native side workspace foundation (Android 14+)
+minApiVersion=101
+targetApiVersion=102
+staticScope=false
+exceptionMode=protective

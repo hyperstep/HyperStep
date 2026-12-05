@@ -1,0 +1,28 @@
+<!-- 此文件已被修改（This file has been modified）。原始项目：NeXtep — Copyright 2026 lujinxin；依据 Apache License 2.0 修改并重新分发。 -->
+<!-- HyperStep 深色模式 Miuix 风格配色。 -->
+<resources>
+    <style name="Theme.HyperStep" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_splash_round</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="colorPrimary">#FF8A3D</item>
+        <item name="colorOnPrimary">#3D1B00</item>
+        <item name="colorPrimaryContainer">#5C2A00</item>
+        <item name="colorOnPrimaryContainer">#FFDCC6</item>
+        <item name="colorSecondary">#FF8A3D</item>
+        <item name="colorOnSecondary">#3D1B00</item>
+        <item name="android:colorAccent">#FF8A3D</item>
+        <item name="colorSecondaryContainer">#5C2A00</item>
+        <item name="colorOnSecondaryContainer">#FFDCC6</item>
+        <item name="colorSurface">#1C1C1E</item>
+        <item name="colorOnSurface">#F2F2F4</item>
+        <item name="colorSurfaceVariant">#2A2A2E</item>
+        <item name="colorOnSurfaceVariant">#C6C6CC</item>
+        <item name="colorOutline">#8E8E96</item>
+        <item name="colorOutlineVariant">#3A3A40</item>
+        <item name="android:colorBackground">#121214</item>
+        <item name="android:statusBarColor">#121214</item>
+        <item name="android:navigationBarColor">#121214</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+# 此文件已被修改（This file has been modified）。
+# 原始项目：NeXtep — Copyright 2026 lujinxin（Apache License 2.0）。
+# HyperStep 作用域：HyperOS 1 ~ 4（Android 14 及以上）。
+com.android.systemui
+android
+system
+com.miui.home
+com.miui.launcher
+com.miui.personalassistant
+com.lbe.parallel
+com.miui.securitycenter

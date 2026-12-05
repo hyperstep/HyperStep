@@ -1,0 +1,33 @@
+HyperStep
+=========
+
+This product is a modified, HyperOS-adapted fork of the upstream project
+**NeXtep** (https://github.com/lujinxin/NeXtep).
+
+Upstream attribution
+--------------------
+NeXtep — Copyright 2026 lujinxin (Jensen Lu)
+NeXtep is licensed under the Apache License 2.0.
+
+This HyperStep distribution retains the original upstream copyright notice and
+the full Apache License 2.0 text. A copy of the license is shipped both at the
+project root (`LICENSE`) and inside the application package
+(`app/src/main/assets/licenses/LICENSE-APACHE-2.0.txt`).
+
+HyperStep modifications
+-----------------------
+HyperStep was ported and adapted to run on **HyperOS 1 ~ 4**, requiring
+**Android 14 (API 34) or above**. The application uses a Miuix-styled settings
+interface and ships a newly drawn launcher icon; no upstream NeXtep launcher
+icon or artwork is reused.
+
+Every file derived from the upstream project and modified for HyperStep carries
+a prominent "此文件已被修改 (This file has been modified)" notice in its header.
+Files that were copied unchanged retain their original upstream headers and
+notices.
+
+Third-party components
+----------------------
+See `THIRD_PARTY_NOTICES.md` and `app/src/main/assets/licenses/` for third-party
+attributions, including the libxposed API, AndroidX, Material Components and
+lunar-java (MIT).

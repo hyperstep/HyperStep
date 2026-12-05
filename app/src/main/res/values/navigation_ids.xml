@@ -1,0 +1,7 @@
+<!-- 此文件已被修改（This file has been modified）。原始项目：NeXtep — Copyright 2026 lujinxin；依据 Apache License 2.0 修改并重新分发。 -->
+<resources>
+    <item name="configuration_pager" type="id" />
+    <item name="settings_scroll" type="id" />
+    <item name="advanced_scroll" type="id" />
+    <item name="about_scroll" type="id" />
+</resources>
